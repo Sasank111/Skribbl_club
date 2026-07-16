@@ -1,8 +1,8 @@
 
 
-#  Skribblrs.io
+#  SketchGuess
 
-Skribblrs.io is a real-time, multiplayer web-based drawing and guessing game — a clone of the popular game [skribbl.io](https://skribbl.io). Players take turns drawing prompts while others try to guess the correct word to score points.
+SketchGuess is a real-time, multiplayer web-based drawing and guessing game. Players take turns drawing prompts while others try to guess the correct word to score points.
 
 ---
 
@@ -48,7 +48,7 @@ Skribblrs.io is a real-time, multiplayer web-based drawing and guessing game —
 
 ```bash
 # Clone the repository
-git clone https://github.com/Sasank111/Skribbl_clone.git
+git clone https://github.com/Sasank111/SketchGuess.git
 
 # Navigate to project directory
 cd Skribblrs.io
@@ -106,12 +106,6 @@ Skribblrs.io/
 ├── package.json            # Project metadata and dependencies
 ```
 
----
-
-##  License
-
-This project is intended for learning and non-commercial purposes.
-Please respect the original creators of [skribbl.io](https://skribbl.io) and other referenced libraries/resources.
 
 ---
 
