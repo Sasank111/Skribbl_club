@@ -50,8 +50,6 @@ SketchGuess is a real-time, multiplayer web-based drawing and guessing game. Pla
 # Clone the repository
 git clone https://github.com/Sasank111/SketchGuess.git
 
-# Navigate to project directory
-cd Skribblrs.io
 
 # Install dependencies
 npm install
